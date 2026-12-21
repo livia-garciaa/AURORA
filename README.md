@@ -1,14 +1,24 @@
 <div align="center">
 
-# LIMEN Archive
+<a href="https://github.com/livia-garciaa"><img src="https://raw.githubusercontent.com/livia-garciaa/livia-garciaa/main/limen-banner.png" width="560" alt="LIMEN · Lab Criativo"></a>
 
-### Aurora — Jão
+# ✦ AURORA ✦
 
-Uma experiência visual de legendas que começa em uma noite escura e revela uma aurora boreal luminosa no desfecho.
+Uma experiência visual de legendas de Jão, em que uma noite escura revela uma aurora boreal luminosa.
 
-**LIMEN Archive · Experiências visuais · 2026**
+**LIMEN · Lab Criativo** &nbsp;·&nbsp; Tradução visual &nbsp;·&nbsp; 2026
+
+[**✧ Acessar o projeto**](https://livia-garciaa.github.io/AURORA/) &nbsp;·&nbsp; [**Ver código-fonte**](https://github.com/livia-garciaa/AURORA/tree/main) &nbsp;·&nbsp; [**Baixar ZIP**](https://github.com/livia-garciaa/AURORA/archive/refs/heads/main.zip)
+
+<a href="https://livia-garciaa.github.io/AURORA/docs/apresentacao/demonstracao.mp4"><img src="docs/apresentacao/preview.jpg" width="850" alt="Aurora boreal na cena final"></a>
+
+[▶ Assistir à demonstração (8 s)](https://livia-garciaa.github.io/AURORA/docs/apresentacao/demonstracao.mp4) · [Arquivo MP4](docs/apresentacao/demonstracao.mp4)
+
+<sub>Captura do projeto em execução · Demonstração sem áudio</sub>
 
 </div>
+
+---
 
 ## Sobre
 
@@ -24,10 +34,10 @@ Para iniciar, pressione **Espaço** no teclado, toque/clique em uma área livre 
 
 Os tempos das nove legendas foram mantidos conforme o arquivo SRT enviado para o projeto. A marcação recebida reúne “Entre no meu corpo, seja água, seja fogo” em uma única legenda. As palavras são mantidas na tradução, mas não provocam mudanças para cenas de água ou fogo: a aurora permanece discreta até o verso final. O SRT de referência está em `captions/`.
 
-## Organização
+## ✧ Organização dos arquivos
 
 ```text
-limen-archive-aurora-jao/
+AURORA/
 ├── assets/
 │   ├── css/
 │   │   └── style.css
@@ -37,6 +47,8 @@ limen-archive-aurora-jao/
 │   ├── js/
 │   │   └── script.js
 │   └── favicon.svg
+├── captions/               # Tempos das legendas
+├── docs/apresentacao/       # Imagens e vídeo
 ├── index.html
 ├── README.md
 ├── LICENSE
@@ -44,6 +56,10 @@ limen-archive-aurora-jao/
 ├── .gitignore
 └── .nojekyll
 ```
+
+## Tecnologias e execução
+
+HTML, CSS e JavaScript puro. Leia `index.html` para conhecer a interface, `assets/css/style.css` para as animações e `assets/js/script.js` para a sincronização. Abra `index.html` em um navegador ou em um servidor HTTP local.
 
 ## Créditos e direitos
 
@@ -59,8 +75,3 @@ A capa exibida no cartão é a fotografia oficial do álbum *Memórias Póstumas
 *Feito com cuidado, linha por linha.*
 
 </div>
-
-
-### Arte da faixa
-
-A capa original do álbum *Memórias Póstumas* é carregada de um endereço de imagem do Grupo Globo. A fotografia é creditada a Hugo Comte; a imagem e a identidade visual do álbum pertencem aos respectivos titulares. O projeto não reivindica autoria dessa arte.
