@@ -12,9 +12,9 @@ Uma experiência visual de legendas de Jão, em que uma noite escura revela uma 
 
 <a href="https://livia-garciaa.github.io/AURORA/docs/apresentacao/demonstracao.mp4"><img src="docs/apresentacao/preview.jpg" width="850" alt="Aurora boreal na cena final"></a>
 
-[▶ Assistir à demonstração (8 s)](https://livia-garciaa.github.io/AURORA/docs/apresentacao/demonstracao.mp4) · [Arquivo MP4](docs/apresentacao/demonstracao.mp4)
+[▶ Assistir à demonstração (até 10 s · Full HD)](https://livia-garciaa.github.io/AURORA/docs/apresentacao/demonstracao.mp4) · [Arquivo MP4](docs/apresentacao/demonstracao.mp4)
 
-<sub>Captura do projeto em execução · Demonstração sem áudio</sub>
+<sub>Captura do projeto em execução · Full HD (1920 × 1080) · Demonstração sem áudio</sub>
 
 </div>
 
